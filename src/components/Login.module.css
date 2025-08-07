@@ -1,0 +1,305 @@
+/* .card {
+  display: flex;
+  flex-direction: column;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  max-width: 1000px;
+  width: 100%;
+}
+
+.left {
+  background: #f5f7fa;
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image {
+  width: 100%;
+  max-width: 450px;
+  margin-left: -110px;
+  
+}
+
+.right {
+  padding: 3rem;
+  flex: 1;
+  background-color: #fff;
+}
+
+.title {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+}
+
+.subtitle {
+  color: #333;
+  font-size: 15px;
+  margin-bottom: 2rem;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  margin-bottom: 0.8rem;
+  outline: none;
+  font-size: 14px;
+}
+
+.input:focus {
+  border-color: #3366ff;
+  box-shadow: 0 0 0 2px rgba(51, 102, 255, 0.2);
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  margin-bottom: 1.5rem;
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.forgot {
+  color: #f43f5e;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.loginBtn {
+  background: #3366ff;
+  color: white;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 15px;
+  transition: 0.3s ease;
+}
+
+.loginBtn:hover {
+  background: #254eda;
+}
+
+.signup {
+  text-align: center;
+  margin-top: 1.5rem;
+  font-size: 14px;
+}
+
+.signupLink {
+  color: #f43f5e;
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.error {
+  color: #ef4444;
+  font-size: 13px;
+  margin-top: -0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+@media (min-width: 768px) {
+  .card {
+    flex-direction: row;
+  }
+
+  .left {
+    width: 50%;
+  }
+
+  .right {
+    width: 50%;
+  }
+} */
+
+
+
+
+
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.left {
+  background: #f5f7fa;
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  order: 1;
+}
+
+.image {
+  width: 100%;
+  max-width: 350px;
+  margin: 0 auto;
+}
+
+.right {
+  padding: 2rem;
+  background-color: #fff;
+  order: 2;
+}
+
+.title {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+  text-align: center;
+}
+
+.subtitle {
+  color: #333;
+  font-size: 14px;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  margin-bottom: 0.8rem;
+  outline: none;
+  font-size: 14px;
+}
+
+.input:focus {
+  border-color: #3366ff;
+  box-shadow: 0 0 0 2px rgba(51, 102, 255, 0.2);
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.forgot {
+  color: #f43f5e;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.loginBtn {
+  background: #3366ff;
+  color: white;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 15px;
+  transition: 0.3s ease;
+  margin-top: 0.5rem;
+}
+
+.loginBtn:hover {
+  background: #254eda;
+}
+
+.signup {
+  text-align: center;
+  margin-top: 1.5rem;
+  font-size: 14px;
+}
+
+.signupLink {
+  color: #f43f5e;
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.error {
+  color: #ef4444;
+  font-size: 13px;
+  margin-top: -0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Responsive Breakpoint */
+@media (min-width: 768px) {
+  .card {
+    flex-direction: row;
+  }
+
+  .left, .right {
+    width: 50%;
+  }
+
+  .left {
+    order: 1;
+    padding: 3rem;
+  }
+
+  .right {
+    order: 2;
+    padding: 3rem;
+  }
+
+  .title,
+  .subtitle {
+    text-align: left;
+  }
+
+  .image {
+    margin-left: -110px;
+  }
+}
+
