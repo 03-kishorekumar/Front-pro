@@ -40,7 +40,7 @@ const SignUp = () => {
     if (Object.keys(validationErrors).length === 0) {
       try {
         setLoading(true);
-        const res = await axios.post('http://localhost:5000/api/sign', {
+        const res = await axios.post('https://back-pro.onrender.com/api/sign', {
           full_name: formData.full_name,
           email_address: formData.email_address,
           password: formData.password,
